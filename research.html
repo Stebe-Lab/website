@@ -7,11 +7,14 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header>
+    <header class="site-header">
         <div class="header-content">
-            <h1 class="lab-title">Kathleen J. Stebe Group</h1>
-            <button class="menu-toggle" id="menuToggle">☰</button>
-            <nav id="navMenu">                
+            <a class="brand" href="index.html">
+                <span class="brand-name">Stebe Group</span>
+                <span class="brand-sub">Chemical &amp; Biomolecular Engineering &middot; University of Pennsylvania</span>
+            </a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Open menu">&#9776;</button>
+            <nav id="navMenu">
                 <ul>
                     <li><a href="index.html" class="nav-link">Home</a></li>
                     <li><a href="research.html" class="nav-link active">Research</a></li>
@@ -24,8 +27,14 @@
         </div>
     </header>
 
+    <section class="page-hero">
+        <div class="hero-inner">
+            <h1>Research</h1>
+            <p>Directed assembly, fluid interfaces and soft matter far from equilibrium.</p>
+        </div>
+    </section>
+
     <div class="container">
-        <h1>Research</h1>
         
         <p>Our research focuses on the understanding of directed assembly in soft matter systems and complex fluid interfaces, often in far from equilibrium settings. We develop fundamental arguments to design novel strategies in material and process design to address societal needs. </p>
 
@@ -60,9 +69,27 @@
         </div>
     </div>
 
-    <footer>
-        <p>&copy; 2026 Kathleen J. Stebe Group. All rights reserved.</p>
-        <p>University of Pennsylvania | School of Engineering and Applied Science</p>
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div>
+                <h4>Kathleen J. Stebe Group</h4>
+                <p>Towne Building, Room 364<br>220 S. 33rd St.<br>Philadelphia, PA 19104</p>
+            </div>
+            <div>
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="research.html">Research</a></li>
+                    <li><a href="people.html">People</a></li>
+                    <li><a href="publications.html">Publications</a></li>
+                    <li><a href="contact.html">Join us</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Affiliation</h4>
+                <p>Department of Chemical and Biomolecular Engineering<br>School of Engineering and Applied Science<br><a href="https://www.upenn.edu" target="_blank">University of Pennsylvania</a></p>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2026 Kathleen J. Stebe Group. All rights reserved.</p>
     </footer>
 
     <script>

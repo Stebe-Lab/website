@@ -7,10 +7,13 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header>
+    <header class="site-header">
         <div class="header-content">
-            <h1 class="lab-title">Kathleen J. Stebe Group</h1>
-            <button class="menu-toggle" id="menuToggle">☰</button>
+            <a class="brand" href="index.html">
+                <span class="brand-name">Stebe Group</span>
+                <span class="brand-sub">Chemical &amp; Biomolecular Engineering &middot; University of Pennsylvania</span>
+            </a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Open menu">&#9776;</button>
             <nav id="navMenu">
                 <ul>
                     <li><a href="index.html" class="nav-link">Home</a></li>
@@ -24,10 +27,29 @@
         </div>
     </header>
 
-    <div class="container">
-        <h1>Publications</h1>
-        
-        <h2>Book Chapters</h2>
+    <section class="page-hero">
+        <div class="hero-inner">
+            <h1>Publications</h1>
+            <p>Book chapters, patents and peer-reviewed articles from the group.</p>
+        </div>
+    </section>
+
+    <div class="container pubs">
+        <div class="year-nav">
+            <a href="#books">Book Chapters</a>
+            <a href="#patents">Patents</a>
+            <a href="#y2025">2025</a>
+            <a href="#y2024">2024</a>
+            <a href="#y2023">2023</a>
+            <a href="#y2022">2022</a>
+            <a href="#y2021">2021</a>
+            <a href="#y2020">2020</a>
+            <a href="#y2010-2019">2010&ndash;2019</a>
+            <a href="#y2000-2009">2000&ndash;2009</a>
+            <a href="#y1990-1999">1990&ndash;1999</a>
+        </div>
+
+        <h2 id="books">Book Chapters</h2>
         <ul>
             <li><p>M. Ghosh, K.J. Stebe, &quot;<a href="http://www.worldscientific.com/doi/abs/10.1142/9789814304696_0002?queryID=%24%7BresultBean.queryID%7D&amp;" target="_blank">Convective Assembly of Patterned Media</a>&quot;, Evaporative Self-Assembly of Ordered Complex Structures, <strong>Ed.</strong>: Z. Lin, ChemInform – Wiley NY USA, 2012, 36, 59-108</p></li>
             <li><p>K.J. Stebe and S.Y. Lin, &quot;<a href="http://booksite.elsevier.com/9780125139106/SIM2TOC.pdf" target="_blank">Dynamic Surface Tension and Surfactant Mass Transfer Kinetics: Measurement and Analysis</a>&quot;, Handbook of Surfaces and Interfaces of Materials, <strong>Ed.</strong>: H.S. Nalwa, Academic Press MA USA, 2001, 2, 56-103</p></li>
@@ -35,7 +57,7 @@
             <li><p>C. Maldarelli and K.J. Stebe, &quot;<a href="http://ebooks.cambridge.org/chapter.jsf?bid=CBO9780511663291&amp;cid=CBO9780511663291A030" title="http://books.google.com/books?hl=en&amp;lr=&amp;id=I3vWJCF-lt4C&amp;oi=fnd&amp;pg=PA327&amp;dq=An+anisotropic,+elastic+mechanical+instability+theory+for+electropermeabilization+of+bilayer+lipid+membranes&amp;ots=HI2D39Mrxz&amp;sig=NSPRB-EFH38StboSX6Z2O8AA18Y" target="_blank">An anisotropic, elastomechanical instability theory for electropermeabilization of bilayer–lipid membranes</a>&quot;, Electrical Trauma: Pathophysiology and Clinical Management, <strong>Eds.</strong>: R.C. Lee, E.G. Cravalho, and J.F. Burke, Cambridge University Press Cambridge UK, 1992, 327-350</p></li>
         </ul>
 
-        <h2>Patents</h2>
+        <h2 id="patents">Patents</h2>
         <ul>
             <li><p>D. Lee, K.J. Stebe, S. Yang, and X. Zhang. "Continuous manufacturing of surface wrinkle features." U.S. Patent Application 17/053,909, filed August 5, 2021.</p></li>
             <li><p>D. Lee, K.J. Stebe, G. Di Vitantonio, and T. Wang. "Robust bijels for interfacial catalysis and interphase separations." U.S. Patent Application 17/053,943, filed July 22, 2021.</p></li>
@@ -46,10 +68,10 @@
             <li><p>N.S. Pesika, K.J. Stebe, and P.C. Searson. "Method of electrolytically depositing materials in a pattern directed by surfactant distribution." U.S. Patent Application US20050069645 A1.</p></li>
         </ul>
 
-        <h2>Peer-Reviewed Articles</h2>
+        <h2 id="articles">Peer-Reviewed Articles</h2>
         <p>A complete list of publications can be found at: <a href="https://scholar.google.com/citations?user=3PitVLwAAAAJ&hl=en" target="_blank">the Stebe Google Scholar page.</a></p>
         
-        <h3>2025</h3>
+        <h3 id="y2025">2025</h3>
         <ul>
             <li><p>Philip R. Iaccarino, Damilola Lawal, Jordan R. Raney, Kathleen J. Stebe, and Daeyeon Lee. "3D Printing of Bicontinuous Nanoparticle-Stabilized Emulsion Gels via Co-Solvent Removal." <i>Small</i> (2025), 21, 51, e04718.</p></li>
             <li><p>Luis E. Ortuno Macias, Felipe Jiménez-Ángeles, Surabh S. Kt, Kathleen J. Stebe, Monica Olvera de la Cruz, Mrinal K. Bera, Wei Bu, Binhua Lin, Charles Maldarelli, and Raymond S Tu. "Supramolecular Assembly of Lanthanide-Binding Tag Peptides for Aqueous Separation of Rare Earth Elements." <i>ACS Nano</i> (2025), 19, 41, 36171.</p></li>
@@ -58,7 +80,7 @@
             <li><p>Luis E. Ortuno Macias, Honghu Zhang, Benjamin M. Ocko, Kathleen J. Stebe, Charles Maldarelli, and Raymond S. Tu. "Enhanced rare earth element recovery with cross-linked glutaraldehyde-lanthanide binding peptides in foam-based separations." <i>JCIS</i> (2025), 678, 1153.</p></li>
         </ul>
         
-        <h3>2024</h3>
+        <h3 id="y2024">2024</h3>
         <ul>
             <li><p>Luis E. Ortuno Macias, Felipe Jiménez-Ángeles, Jason G. Marmorstein, Yiming Wang, Stephen A. Crane, Surabh KT, Pan Sun, Bikash Sapkota, Eshe Hummingbird, Woojin Jung, Baofu Qiao, Daeyeon Lee, Ivan J Dmochowski, Robert J. Messinger, Mark L. Schlossman, Cesar De La Fuente-Nunez, Ravi Radhakrishnan, E. James Petersson, Monica Olvera de la Cruz, Wei Bu, Mrinal Bera, Binhua Lin, Raymond S. Tu, Kathleen J. Stebe, and Charles Maldarelli. "Lanthanide binding peptide surfactants at air–aqueous interfaces for interfacial separation of rare earth elements." <i>PNAS</i> (2024), 121, 52, e2411763121.</p></li>
             <li><p>Jason G. Marmorstein, Vinayak V. Pagar, Eshe Hummingbird, Ibrahim G. Saleh, Hoang Anh T. Phan, Yanan Chang, Kyle D. Shaffer, Yarra Venkatesh, Ivan J. Dmochowski, Kathleen J. Stebe, and E James Petersson. "Improved Large-Scale Synthesis of Acridonylalanine for Diverse Peptide and Protein Applications." <i>Bioconjugate Chemistry</i> (2024), 35, 12, 1913.</p></li>
@@ -69,7 +91,7 @@
             <li><p>Jiayi Deng, Mehdi Molaei, Nicholas G. Chisholm, Scarlett E. Clarke, and Kathleen J Stebe. "Swimmers at interfaces enhance interfacial transport." <i>Soft Matter</i> (2024), 20, 26, 5245.</p></li>
         </ul>
 
-        <h3>2023</h3>
+        <h3 id="y2023">2023</h3>
         <ul>
             <li><p>Jiayi Deng, Mehdi Molaei, Nicholas G. Chisholm, and Kathleen J. Stebe. "Interfacial flow around a pusher bacterium". <i>Journal of Fluid Mechanics</i> (2023), 976, A18.</p></li>
             <li><p>Tiancheng Wang, Yuzhe Xiao, Jonathan L. King, Mikhail A. Kats, Kathleen J. Stebe, and Daeyeon Lee. "Bioinspired Switchable Passive Daytime Radiative Cooling Coatings." <i>ACS Appl. Mater. Interfaces</i> (2023). 15, 41, 48716-48724. </p></li>
@@ -79,7 +101,7 @@
             <li><p>Tiancheng Wang, Robert A. Riggleman, Daeyeon Lee, and Kathleen J. Stebe. "Bicontinuous interfacially jammed emulsion gels with nearly uniform sub-micrometer domains <i>via</i> regulated co-solvent removal." <i>Materials Horizons</i> (2023), 4.</p></li>
         </ul>
 
-        <h3>2022</h3>
+        <h3 id="y2022">2022</h3>
         <ul>
             <li><p>Wilfredo Mendez-Ortiz, Kathleen J. Stebe, and Daeyeon Lee. &ldquo;Ionic Strength-Dependent Assembly of Polyelectrolyte-Nanoparticle Membranes via Interfacial Complexation at a Water-Water Interface.&rdquo; <em>ACS Nano</em> (2022). 16, 12, 21087-21097. </p></li>
             <p>Tianyi Yao, Ziga Kos, Qi Xing Zhang, Yimin Luo, Francesca Serra, Edward B. Steager, Miha Ravnik, and Kathleen J. Stebe. &ldquo;Nematic Colloidal Micro-Robots as Physically Intelligent Systems.&rdquo; <em>Advanced Functional Materials</em> (2022). Vol 32, Issue 44. <br />
@@ -88,7 +110,7 @@
             <li><p>Min Jun Oh, Alaa Babeer, Yuan Liu, Zhi Ren, Jingyu Wu, David A. Issadore, and Kathleen J. Stebe, Daeyeon Lee, Edward Steager. &ldquo;Surface Topography-Adaptive Robotic Superstructures for Biofilm Removal and Pathogen Detection on Human Teeth.&rdquo; <em>ACS Nano </em>(2022). 16, 8, 11998-12012. </p></li>
             </ul>
 
-        <h3>2021</h3>
+        <h3 id="y2021">2021</h3>
         <ul>
             <li><p>Di Vitantonio, Giuseppe, Tiancheng Wang, Kathleen J. Stebe, and Daeyeon Lee. &quot;Fabrication and application of bicontinuous interfacially jammed emulsions gels.&quot; Applied Physics Reviews 8, no. 2 (2021): 021323.</p></li>
             <li><p>Venkatesh, R. Bharath, Neha Manohar, Yiwei Qiang, Haonan Wang, Hong Huy Tran, Baekmin Q. Kim, Anastasia Neuman et al. &quot;Polymer-Infiltrated Nanoparticle Films Using Capillarity-Based Techniques: Toward Multifunctional Coatings and Membranes.&quot; Annual Review of Chemical and Biomolecular Engineering 12 (2021): 411-437.</p></li>
@@ -97,7 +119,7 @@
             <li><p>Rivas, David P., Nathan D. Hedgecock, Kathleen J. Stebe, and Robert L. Leheny. &quot;Dynamic and mechanical evolution of an oil-water interface during bacterial biofilm formation.&quot; Soft Matter (2021).</p></li>
         </ul>
 
-        <h3>2020</h3>
+        <h3 id="y2020">2020</h3>
         <ul>
             <li><p>Lan, Yang, Jingyu Wu, Syung Hun Han, Sagar Yadavali, David Issadore, Kathleen J. Stebe, and Daeyeon Lee. &quot;Scalable Synthesis of Janus Particles with High Naturality.&quot; ACS Sustainable Chemistry &amp; Engineering 8, no. 48 (2020): 17680-17686.</p></li>
             <li><p>Manohar, Neha, Kathleen J. Stebe, and Daeyeon Lee. &quot;Effect of confinement on solvent-driven infiltration of the polymer into nanoparticle packings.&quot; Macromolecules 53, no. 15 (2020): 6740-6746.</p></li>
@@ -111,7 +133,7 @@
             <li><p>Venkatesh, R. Bharath, Tianren Zhang, Neha Manohar, Kathleen J. Stebe, Robert A. Riggleman, and Daeyeon Lee. &quot;Effect of polymer–nanoparticle interactions on solvent-driven infiltration of polymer (SIP) into nanoparticle packings: a molecular dynamics study.&quot; Molecular Systems Design &amp; Engineering 5, no.3 (2020): 666-674.</p></li>
         </ul>
                     
-        <h3>2010-2019</h3>
+        <h3 id="y2010-2019">2010&ndash;2019</h3>
         <ul>
             <li><p>Assoian, Richard K., Nathan  D. Bade, Caroline V. Cameron, and Kathleen J. Stebe. &quot;Cellular sensing of  micron-scale curvature: a frontier in understanding the microenvironment.&quot;  Open biology 9, no. 10 (2019):  190155.</p></li>
             <li><p>Y. Lan, J. Choi, H. Li, Y. Jia, R. Huang, K. J. Stebe,  D. Lee, &ldquo;<a href="https://pubs.acs.org/doi/abs/10.1021/acs.iecr.9b02697" target="_blank">Janus particles with varying configurations for emulsion  stabilization</a>,&rdquo; Industrial &amp; Engineering Chemistry Research, 2019,  published online.</p></li>
@@ -199,7 +221,7 @@
             <li><p>L.E. Dickinson,  C.C. Ho, G.M. Wang, K.J. Stebe, and S. Gerecht, &quot;<a href="http://www.sciencedirect.com/science/article/pii/S0142961210004151" target="_blank">Functional surfaces for high-resolution analysis of cancer cell  interactions on exogenous hyaluronic acid</a>&quot;,  Biomaterials, 2010, 31, 5472-5478</p></li>
             <p> M.H. Lee, D.H.  Reich, K.J. Stebe, and R.L. Leheny, &quot;<a href="http://pubs.acs.org/doi/abs/10.1021/la902881f" target="_blank">Combined  Passive and Active Microrheology Study of Protein-Layer Formation at an  Air-Water Interface</a>&quot;, Langmuir, 2010, 26, 2650-2658</p>                    </ul>
  
-        <h3>2000-2009</h3>
+        <h3 id="y2000-2009">2000&ndash;2009</h3>
         <ul>
             <li><p>K.J. Stebe, E.  Lewandowski, and M. Ghosh, &quot;<a href="http://www.sciencemag.org/content/325/5937/159.short" target="_blank">Oriented Assembly of Metamaterials</a>&quot;,  Science, 2009, 325, 159-160</p></li>
             <li><p>M.H. Lee, C.P.  Lapointe, D.H. Reich, K.J. Stebe, and R.L. Leheny, &quot;<a href="http://pubs.acs.org/doi/abs/10.1021/la900408y" target="_blank">Interfacial  Hydrodynamic Drag on Nanowires Embedded in Thin Oil Films and Protein Layers</a>&quot;, Langmuir, 2009, 25, 7976-7982</p></li>
@@ -240,7 +262,7 @@
             <li><p> J.K. Ferri and  K.J. Stebe, &quot;<a href="http://linkinghub.elsevier.com/retrieve/pii/S0001868699000275" target="_blank">Which surfactants reduce surface tension faster? A scaling argument for  diffusion-controlled adsorption</a>&quot;  invited contribution, Adv. Colloid Interface Sci., 1999, 85, 61-97</p></li>
         </ul>
 
-        <h3>1990-1999</h3>
+        <h3 id="y1990-1999">1990&ndash;1999</h3>
         <ul>
             <li><p>C.D. Eggleton,  Y.P. Pawar and K.J. Stebe, &quot;<a href="http://www.umbc.edu/bfml/7JFM385.pdf" target="_blank">Insoluble  surfactants on a drop in an extensional flow: A generalization of the stagnated  surface limit to deforming interfaces</a>&quot;, J.  Fluid Mech., 1999, 385, 79-99</p></li>
             <li><p>S.S. Datwani and  K.J. Stebe, &quot;<a href="http://linkinghub.elsevier.com/retrieve/pii/S0021979799964949" target="_blank">The dynamic adsorption of charged amphiphiles: The evolution of the  surface concentration, surface potential and surface tension</a>&quot;, J. Colloid Interf. Sci., 1999, 219, 282-297</p></li>
@@ -266,9 +288,27 @@
         </ul>
     </div>
 
-    <footer>
-        <p>&copy; 2026 Kathleen J. Stebe Group. All rights reserved.</p>
-        <p>University of Pennsylvania | School of Engineering and Applied Science</p>
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div>
+                <h4>Kathleen J. Stebe Group</h4>
+                <p>Towne Building, Room 364<br>220 S. 33rd St.<br>Philadelphia, PA 19104</p>
+            </div>
+            <div>
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="research.html">Research</a></li>
+                    <li><a href="people.html">People</a></li>
+                    <li><a href="publications.html">Publications</a></li>
+                    <li><a href="contact.html">Join us</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Affiliation</h4>
+                <p>Department of Chemical and Biomolecular Engineering<br>School of Engineering and Applied Science<br><a href="https://www.upenn.edu" target="_blank">University of Pennsylvania</a></p>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2026 Kathleen J. Stebe Group. All rights reserved.</p>
     </footer>
 
     <script>

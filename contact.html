@@ -7,10 +7,13 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header>
+    <header class="site-header">
         <div class="header-content">
-            <h1 class="lab-title">Kathleen J. Stebe Group</h1>
-            <button class="menu-toggle" id="menuToggle">☰</button>
+            <a class="brand" href="index.html">
+                <span class="brand-name">Stebe Group</span>
+                <span class="brand-sub">Chemical &amp; Biomolecular Engineering &middot; University of Pennsylvania</span>
+            </a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Open menu">&#9776;</button>
             <nav id="navMenu">
                 <ul>
                     <li><a href="index.html" class="nav-link">Home</a></li>
@@ -24,12 +27,20 @@
         </div>
     </header>
 
+    <section class="page-hero">
+        <div class="hero-inner">
+            <h1>Contact Us</h1>
+            <p>Get in touch with the Stebe Group.</p>
+        </div>
+    </section>
+
     <div class="container">
-        <h1>Contact Us</h1>
 
-        <p>We welcome inquiries from prospective students, collaborators, and anyone interested in our research.</p>
+        <p class="lead">We welcome inquiries from prospective students, collaborators, and anyone interested in our research.</p>
 
-        <div class="highlight-box" style="margin-top: 2rem;">
+        <div class="contact-grid">
+
+        <div class="highlight-box">
             <h2>Join us!</h2>
             <p>We are always looking for motivated undergraduate students, graduate students, and postdocs to join our group. <br>If you're interested in our research, please refer to the following links: </p>
             <p><strong>Undergraduate:</strong> <a href="mailto:kstebe@seas.upenn.edu">kstebe@seas.upenn.edu</a></p>
@@ -50,11 +61,30 @@
                 <iframe src="https://www.google.com/maps/d/u/0/embed?mid=1ZMRXCm1YPQzrOU_yR2QBLqtrsqzgeQ4" title="Map to Towne Building, University of Pennsylvania" loading="lazy"></iframe>
             </div>
         </div>
+        </div>
     </div>
 
-    <footer>
-        <p>&copy; 2026 Kathleen J. Stebe Group. All rights reserved.</p>
-        <p>University of Pennsylvania | School of Engineering and Applied Science</p>
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div>
+                <h4>Kathleen J. Stebe Group</h4>
+                <p>Towne Building, Room 364<br>220 S. 33rd St.<br>Philadelphia, PA 19104</p>
+            </div>
+            <div>
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="research.html">Research</a></li>
+                    <li><a href="people.html">People</a></li>
+                    <li><a href="publications.html">Publications</a></li>
+                    <li><a href="contact.html">Join us</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Affiliation</h4>
+                <p>Department of Chemical and Biomolecular Engineering<br>School of Engineering and Applied Science<br><a href="https://www.upenn.edu" target="_blank">University of Pennsylvania</a></p>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2026 Kathleen J. Stebe Group. All rights reserved.</p>
     </footer>
 
     <script>

@@ -7,10 +7,13 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header>
+    <header class="site-header">
         <div class="header-content">
-            <h1 class="lab-title">Kathleen J. Stebe Group</h1>
-            <button class="menu-toggle" id="menuToggle">☰</button>
+            <a class="brand" href="index.html">
+                <span class="brand-name">Stebe Group</span>
+                <span class="brand-sub">Chemical &amp; Biomolecular Engineering &middot; University of Pennsylvania</span>
+            </a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Open menu">&#9776;</button>
             <nav id="navMenu">
                 <ul>
                     <li><a href="index.html" class="nav-link">Home</a></li>
@@ -24,11 +27,17 @@
         </div>
     </header>
 
+    <section class="page-hero">
+        <div class="hero-inner">
+            <h1>Lab Members</h1>
+            <p>The students, postdocs and alumni of the Stebe Group.</p>
+        </div>
+    </section>
+
     <div class="container">
-        <h1>Lab Members</h1>
         <h2>Principal Investigator</h2>
 
-        <div class="person-card">
+        <div class="person-card pi-card">
             <div class="person-photo">
                 <img src="images/kate.jpg" alt="Dr. Kathleen J. Stebe">
             </div>
@@ -36,10 +45,12 @@
                 <h3>Dr. Kathleen J. Stebe</h3>
                 <p>Professor of Chemical and Biomolecular Engineering</p>
                 <p>Richer and Elizabeth M. Goodwin Professor of Engineering and Applied Science</p>
-                <p>Member, National Academy of Engineering<br><br></p>
+                <p>Member, National Academy of Engineering</p>
+                <p>&nbsp;</p>
                 <p>B.A. in Economics, City College of New York</p>
                 <p>Ph.D. in Chemical Engineering, Levich Institute: City College of New York</p>
-                <p>Postdoctoral Training: Compiègne Université de Technologie (UTC), France<br><br></p>
+                <p>Postdoctoral Training: Compiègne Université de Technologie (UTC), France</p>
+                <p>&nbsp;</p>
                 <p><strong>Email:</strong> <a href="mailto:kstebe@seas.upenn.edu">kstebe@seas.upenn.edu</a></p>
                 <p><strong>Phone:</strong> (215) 898-4515 </p>
             </div>
@@ -52,6 +63,7 @@
         </div>
 
         <h2>Postdoctoral Researchers</h2>
+        <div class="people-grid">
         <div class="person-card">
             <div class="person-photo">
                 <img src="images/woojin.jpg" alt="Dr. Woojin Jung">
@@ -61,7 +73,6 @@
                 <p><strong>Joined Lab:</strong> June 2023 </p>
                 <p><strong>Degree(s):</strong> Ph.D. in Chemical Engineering, Sungkyunkwan University</p>
                 <p><strong>Hometown:</strong> Seoul, Republic of Korea</p>
-                <p><strong>Research Interests:</strong> </p>
                 <p><strong>Email:</strong> <a href="mailto:woojinj@seas.upenn.edu">woojinj@seas.upenn.edu</a></p>
             </div>
         </div>
@@ -79,8 +90,10 @@
                 <p><strong>Email:</strong> <a href="mailto:gauri1@seas.upenn.edu">gauri1@seas.upenn.edu</a></p>
             </div>
         </div>
+        </div>
 
         <h2>Graduate Students</h2>
+        <div class="people-grid">
         <div class="person-card">
             <div class="person-photo">
                 <img src="images/stephen.jpg" alt="Stephen Crane">
@@ -90,8 +103,6 @@
                 <p><strong>Joined Lab:</strong> Fall 2021 </p>
                 <p><strong>Program:</strong> Ph.D. Candidate in Chemical and Biomolecular Engineering (CBE) </p>
                 <p><strong>Degree(s):</strong> B.S. in Chemical Engineering, Lehigh University </p>
-                <p><strong>Research Focus:</strong> </p>
-                <p><strong>Hometown:</strong> </p>
                 <p><strong>Email:</strong> <a href="mailto:cranest@seas.upenn.edu">cranest@seas.upenn.edu</a></p>
             </div>
         </div>
@@ -105,8 +116,6 @@
                 <p><strong>Joined Lab:</strong> Fall 2021 </p>
                 <p><strong>Program:</strong> Ph.D. Candidate in Chemical and Biomolecular Engineering (CBE) </p>
                 <p><strong>Degree(s):</strong> B.S. in Chemical Engineering, MIT </p>
-                <p><strong>Research Focus:</strong> </p>
-                <p><strong>Hometown:</strong> </p>
                 <p><strong>Email:</strong> <a href="mailto:hoangtd@seas.upenn.edu">hoangtd@seas.upenn.edu</a></p>
             </div>
         </div>
@@ -117,12 +126,9 @@
             </div>
             <div class="person-info">
                 <h3>Zhijian Zhou</h3>
-                <p><strong>Joined Lab:</strong>  </p>
                 <p><strong>Program:</strong> Ph.D. Candidate in Chemical and Biomolecular Engineering (CBE) </p>
                 <p><strong>Degree(s):</strong> M.S. in Chemical and Biomolecular Engineering, University of Pennsylvania </p>
                 <p>B.S. in Chemical Engineering, Pennsylvania State University </p>
-                <p><strong>Research Focus:</strong> </p>
-                <p><strong>Hometown:</strong> </p>
                 <p><strong>Email:</strong> <a href="mailto:zzj248@seas.upenn.edu">zzj248@seas.upenn.edu</a></p>
             </div>
         </div>
@@ -186,9 +192,10 @@
                 <p><strong>Email:</strong> <a href="mailto:tingyu16@seas.upenn.edu">tingyu16@seas.upenn.edu</a></p>
             </div>
         </div>
+        </div>
 
         <h2>Lab Alumni</h2>
-        <div class="highlight-box">
+        <div class="highlight-box alumni">
             <h3>Postdoctoral Researchers</h3>
             <ul>
                 <li>Dr. Claire Doré</li>
@@ -262,9 +269,27 @@
         </div>
     </div>
 
-    <footer>
-        <p>&copy; 2026 Kathleen J. Stebe Group. All rights reserved.</p>
-        <p>University of Pennsylvania | School of Engineering and Applied Science</p>
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div>
+                <h4>Kathleen J. Stebe Group</h4>
+                <p>Towne Building, Room 364<br>220 S. 33rd St.<br>Philadelphia, PA 19104</p>
+            </div>
+            <div>
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="research.html">Research</a></li>
+                    <li><a href="people.html">People</a></li>
+                    <li><a href="publications.html">Publications</a></li>
+                    <li><a href="contact.html">Join us</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Affiliation</h4>
+                <p>Department of Chemical and Biomolecular Engineering<br>School of Engineering and Applied Science<br><a href="https://www.upenn.edu" target="_blank">University of Pennsylvania</a></p>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2026 Kathleen J. Stebe Group. All rights reserved.</p>
     </footer>
 
     <script>
