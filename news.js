@@ -3,7 +3,7 @@
  * To add an item, copy one entry and paste it at the TOP of the list.
  *   date:  shown on the card, e.g. "2026" or "July 2025"
  *   year:  used to group items on the News page
- *   title: one short sentence, e.g. "Dr. Hashir Gauri joins the team"
+ *   title: one short sentence, e.g. "Hashir joins the team"
  *   text:  one short line under the headline, e.g. the paper title or "Welcome Hashir as a new postdoc!" (optional)
  *   link:  a URL, e.g. to the paper (optional)
  * The home page shows every item in a sideways scroller, newest first.
@@ -19,7 +19,7 @@ const NEWS = [
     { year: 2026, date: "May 2, 2026", title: "Oluwafemi's paper published in <i>Advanced Materials Interfaces</i>.",
       text: "&ldquo;Magnetically actuated drops-on-stilts microrobots for transport and delivery of hydrophobic cargo&rdquo;",
       link: "https://doi.org/10.1002/admi.70508" },
-    { year: 2026, date: "May 2026", title: "Dr. Elham Rahimi joins the team",
+    { year: 2026, date: "May 2026", title: "Elham joins the team",
       text: "Welcome Elham as a new postdoc!" },
     { year: 2026, date: "February 12, 2026", title: "Ivy's paper published in <i>ACS Applied Materials &amp; Interfaces</i>.",
       text: "&ldquo;pH-tunable, ligand-free selective separation of rare earth elements using silica nanoparticles&rdquo;",
@@ -34,18 +34,18 @@ const NEWS = [
       link: "https://doi.org/10.1021/acsnano.5c05056" },
     { year: 2025, date: "September 23, 2025", title: "Oluwafemi successfully defends thesis",
       text: "Congratulations, Dr. Ligan!" },
-    { year: 2025, date: "Fall 2025", title: "Ting Yu (Irene) Chen joins the team",
+    { year: 2025, date: "Fall 2025", title: "Irene joins the team",
       text: "Welcome Irene as a new Ph.D. student!" },
     { year: 2025, date: "August 29, 2025", title: "Ivy successfully defends thesis",
       text: "Congratulations, Dr. Dai!" },
-    { year: 2025, date: "July 2025", title: "Dr. Hashir Gauri joins the team",
+    { year: 2025, date: "July 2025", title: "Hashir joins the team",
       text: "Welcome Hashir as a new postdoc!" },
     { year: 2025, date: "June 25, 2025", title: "Jed-Joan successfully defends thesis",
       text: "Congratulations, Dr. Edziah!" },
     { year: 2024, date: "December 19, 2024", title: "Peptide surfactant paper published in <i>PNAS</i>.",
       text: "&ldquo;Lanthanide binding peptide surfactants at air&ndash;aqueous interfaces for interfacial separation of rare earth elements&rdquo;",
       link: "https://doi.org/10.1073/pnas.2411763121" },
-    { year: 2024, date: "Fall 2024", title: "Hrishabh Singh joins the team",
+    { year: 2024, date: "Fall 2024", title: "Hrishabh joins the team",
       text: "Welcome Hrishabh as a new Ph.D. student!" },
     { year: 2024, date: "August 5, 2024", title: "Stephen's paper published in <i>Soft Matter</i>.",
       text: "&ldquo;Interfacial rheology of lanthanide binding peptide surfactants at the air&ndash;water interface&rdquo;",
@@ -59,9 +59,9 @@ const NEWS = [
     { year: 2023, date: "October 9, 2023", title: "Tiancheng's paper published in <i>ACS Applied Materials &amp; Interfaces</i>.",
       text: "&ldquo;Bioinspired switchable passive daytime radiative cooling coatings&rdquo;",
       link: "https://doi.org/10.1021/acsami.3c11338" },
-    { year: 2023, date: "Fall 2023", title: "Gabriela Gomez-Dopazo joins the team",
+    { year: 2023, date: "Fall 2023", title: "Gabriela joins the team",
       text: "Welcome Gabriela as a new Ph.D. student!" },
-    { year: 2023, date: "June 2023", title: "Dr. Woojin Jung joins the team",
+    { year: 2023, date: "June 2023", title: "Woojin joins the team",
       text: "Welcome Woojin as a new postdoc!" },
     { year: 2023, date: "February 7, 2023", title: "Tiancheng's paper published in <i>Materials Horizons</i>.",
       text: "&ldquo;Bicontinuous interfacially jammed emulsion gels with nearly uniform sub-micrometer domains via regulated co-solvent removal&rdquo;",
@@ -69,7 +69,7 @@ const NEWS = [
     { year: 2022, date: "November 30, 2022", title: "Wilfredo's paper published in <i>ACS Nano</i>.",
       text: "&ldquo;Ionic strength-dependent assembly of polyelectrolyte-nanoparticle membranes via interfacial complexation at a water-water interface&rdquo;",
       link: "https://doi.org/10.1021/acsnano.2c08916" },
-    { year: 2022, date: "Fall 2022", title: "Phil Iaccarino joins the team",
+    { year: 2022, date: "Fall 2022", title: "Phil joins the team",
       text: "Welcome Phil as a new Ph.D. student!" },
     { year: 2022, date: "August 26, 2022", title: "Tianyi's paper published in <i>Science Advances</i>.",
       text: "&ldquo;Topological defect-propelled swimming of nematic colloids&rdquo;",
@@ -82,7 +82,7 @@ const NEWS = [
     { year: 2021, date: "June 2, 2021", title: "Mehdi's paper published in <i>Physical Review Letters</i>.",
       text: "&ldquo;Interfacial flow around Brownian colloids&rdquo;",
       link: "https://doi.org/10.1103/PhysRevLett.126.228003" },
-    { year: 2021, date: "Summer 2021", title: "Elaine Nagahara joins the team",
+    { year: 2021, date: "Summer 2021", title: "Elaine joins the team",
       text: "Welcome Elaine as a summer REU student!" },
     { year: 2021, date: "2021", title: "Jed-Joan receives an NSF Graduate Research Fellowship. Congratulations!",
       text: "Jed-Joan was named a 2021 NSF Graduate Research Fellow." },
@@ -168,8 +168,13 @@ function newsCard(n) {
         '</div>';
 }
 
-/* Home page: the newest items */
-function renderLatestNews(id, count) {
+/* Home page: all items, grouped into pages of 6 for the sideways scroller */
+function renderLatestNews(id, perPage) {
     const el = document.getElementById(id);
-    if (el) el.innerHTML = NEWS.slice(0, count).map(newsCard).join('');
+    if (!el) return;
+    let html = '';
+    for (let i = 0; i < NEWS.length; i += perPage) {
+        html += '<div class="news-page">' + NEWS.slice(i, i + perPage).map(newsCard).join('') + '</div>';
+    }
+    el.innerHTML = html;
 }

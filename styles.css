@@ -633,14 +633,17 @@ button {
     scrollbar-width: thin;
     scrollbar-color: var(--line) transparent;
 }
-.news-track .news-card {
-    flex: 0 0 calc((100% - 2.5rem) / 3);
-    min-width: 0;
+.news-page {
+    flex: 0 0 100%;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+    align-content: start;
     scroll-snap-align: start;
 }
 @media (max-width: 1000px) {
-    .news-track .news-card { flex-basis: calc((100% - 1.25rem) / 2); }
+    .news-page { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 640px) {
-    .news-track .news-card { flex-basis: 85%; }
+    .news-page { grid-template-columns: 1fr; }
 }
