@@ -6,7 +6,7 @@
  *   title: one short sentence, e.g. "Dr. Hashir Gauri joins the team"
  *   text:  one short line under the headline, e.g. the paper title or "Welcome Hashir as a new postdoc!" (optional)
  *   link:  a URL, e.g. to the paper (optional)
- * The home page shows the first 6 items; the News page shows them all.
+ * The home page shows every item in a sideways scroller, newest first.
  */
 const NEWS = [
     { year: 2026, date: "November 25, 2026", title: "Jacky's paper published in <i>PNAS</i>.",
@@ -172,15 +172,4 @@ function newsCard(n) {
 function renderLatestNews(id, count) {
     const el = document.getElementById(id);
     if (el) el.innerHTML = NEWS.slice(0, count).map(newsCard).join('');
-}
-
-/* News page: every item, grouped by year */
-function renderNewsArchive(id) {
-    const el = document.getElementById(id);
-    if (!el) return;
-    const years = [...new Set(NEWS.map(n => n.year))];
-    el.innerHTML = years.map(y =>
-        '<h2 id="y' + y + '">' + y + '</h2><div class="news-grid">' +
-        NEWS.filter(n => n.year === y).map(newsCard).join('') + '</div>'
-    ).join('');
 }
