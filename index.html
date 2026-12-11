@@ -59,7 +59,8 @@
                     <button type="button" class="news-arrow" id="newsNext" aria-label="Next news">&rarr;</button>
                 </div>
             </div>
-            <div class="news-track" id="latestNews" tabindex="0" aria-label="Latest news, scroll sideways for more"></div>
+            <div class="news-track" id="latestNews" aria-live="polite"></div>
+            <div class="news-pager" id="newsPager" aria-label="News pages"></div>
         </div>
 
         <div class="section split">
@@ -100,24 +101,33 @@
     <script>
         renderLatestNews('latestNews', 6);
 
-        // News scroller: arrow buttons and keys move one page of 6 cards
-        const track = document.getElementById('latestNews');
+        // News pages: arrows and numbered buttons switch between pages of 6
+        const pages = document.querySelectorAll('#latestNews .news-page');
         const prev = document.getElementById('newsPrev');
         const next = document.getElementById('newsNext');
-        const step = () => track.clientWidth;
-        prev.addEventListener('click', () => track.scrollBy({ left: -step(), behavior: 'smooth' }));
-        next.addEventListener('click', () => track.scrollBy({ left: step(), behavior: 'smooth' }));
-        track.addEventListener('keydown', e => {
-            if (e.key === 'ArrowRight') { e.preventDefault(); next.click(); }
-            if (e.key === 'ArrowLeft') { e.preventDefault(); prev.click(); }
-        });
-        const updateArrows = () => {
-            prev.disabled = track.scrollLeft <= 8;
-            next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 8;
-        };
-        track.addEventListener('scroll', updateArrows);
-        window.addEventListener('resize', updateArrows);
-        updateArrows();
+        const pager = document.getElementById('newsPager');
+        pager.innerHTML = Array.from(pages, (_, i) =>
+            '<button type="button" aria-label="News page ' + (i + 1) + '">' + (i + 1) + '</button>').join('');
+        const pageButtons = pager.querySelectorAll('button');
+        let current = 0;
+        function showPage(i, scroll) {
+            current = Math.max(0, Math.min(pages.length - 1, i));
+            pages.forEach((p, j) => p.hidden = j !== current);
+            pageButtons.forEach((btn, j) => {
+                btn.classList.toggle('active', j === current);
+                if (j === current) btn.setAttribute('aria-current', 'true'); else btn.removeAttribute('aria-current');
+            });
+            prev.disabled = current === 0;
+            next.disabled = current === pages.length - 1;
+            if (scroll) {
+                const top = document.querySelector('.news-head').getBoundingClientRect().top;
+                if (top < 0) document.querySelector('.news-head').scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+        prev.addEventListener('click', () => showPage(current - 1));
+        next.addEventListener('click', () => showPage(current + 1));
+        pageButtons.forEach((btn, j) => btn.addEventListener('click', () => showPage(j, true)));
+        showPage(0);
 
         const menuToggle = document.getElementById('menuToggle');
         const navMenu = document.getElementById('navMenu');

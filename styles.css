@@ -621,25 +621,35 @@ button {
 .news-arrow:disabled { opacity: 0.35; cursor: default; }
 .news-arrow:focus-visible, .news-track:focus-visible { outline: 3px solid rgba(153, 0, 0, 0.4); outline-offset: 2px; }
 
-.news-track {
+.news-track { padding-bottom: 0.5rem; }
+.news-page[hidden] { display: none; }
+.news-pager {
     display: flex;
-    gap: 1.25rem;
-    overflow-x: auto;
-    align-items: flex-start;
-    scroll-snap-type: x mandatory;
-    scroll-padding-inline: 0.25rem;
-    padding: 0.25rem 0.25rem 1.25rem;
-    margin: 0 -0.25rem;
-    scrollbar-width: thin;
-    scrollbar-color: var(--line) transparent;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-top: 1.5rem;
 }
+.news-pager button {
+    min-width: 40px;
+    height: 40px;
+    padding: 0 0.6rem;
+    border-radius: 8px;
+    border: 1px solid var(--line);
+    background: #fff;
+    color: var(--navy);
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+.news-pager button:hover { border-color: var(--navy); }
+.news-pager button.active { background: var(--navy); border-color: var(--navy); color: #fff; }
 .news-page {
-    flex: 0 0 100%;
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 1.25rem;
     align-content: start;
-    scroll-snap-align: start;
 }
 @media (max-width: 1000px) {
     .news-page { grid-template-columns: repeat(2, minmax(0, 1fr)); }
