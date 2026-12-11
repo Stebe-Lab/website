@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stebe Lab - Home</title>
+    <meta name="claude:search" content="A multi-page research lab website with a navy header bar and tabs for Home, Research, People, Publications, Media and Contact. Visitors read about the lab's soft matter and fluid interface research, browse lab members and alumni, and scan publications by year. Resembles a typical university lab group homepage.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1 class="lab-title">Kathleen J. Stebe Group</h1>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+            <nav id="navMenu">
+                <ul>
+                    <li><a href="index.html" class="nav-link active">Home</a></li>
+                    <li><a href="research.html" class="nav-link">Research</a></li>
+                    <li><a href="people.html" class="nav-link">People</a></li>
+                    <li><a href="publications.html" class="nav-link">Publications</a></li>
+                    <li><a href="media.html" class="nav-link">Media</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <h1>Welcome to the Stebe Lab!</h1>
+
+        <div class="highlight-box">
+            <h2>Our Mission</h2>
+            <p>We study directed assembly in soft matter systems and complex fluid interfaces, often in far-from-equilibrium settings. We develop fundamental arguments to design new strategies in materials and process design that address societal needs.</p>
+        </div>
+
+        <h2>Latest News</h2>
+        <div class="research-area">
+            <h3>New Publications - 2025</h3>
+            <p>Recent work from the group includes 3D printing of bicontinuous nanoparticle-stabilized emulsion gels in <i>Small</i>, and supramolecular assembly of lanthanide-binding tag peptides for aqueous separation of rare earth elements in <i>ACS Nano</i>. See all of our <a href="publications.html">publications</a>.</p>
+        </div>
+
+        <div class="research-area">
+            <h3>New Lab Members - 2025</h3>
+            <p>Please welcome Dr. Hashir Gauri, who joined as a postdoctoral researcher in July 2025, and Ting Yu (Irene) Chen, who joined as a Ph.D. student in Fall 2025. Meet the whole group on our <a href="people.html">People</a> page.</p>
+        </div>
+
+        <div class="research-area">
+            <h3>National Academy of Engineering</h3>
+            <p>Professor Stebe was elected to the National Academy of Engineering in 2021 for contributions to understanding of nonequilibrium processes at soft matter interfaces and their impact on new technologies.</p>
+        </div>
+
+        <h2>About Our Research</h2>
+        <p>We study directed assembly by energies stored in soft matter to make new, reconfigurable materials. Fluid interfaces are a central theme: they are highly deformable and dynamic, they can be curved by confinement or applied fields, and they can be reconfigured by drop break-up or film instabilities. To understand assembly at interfaces, we study capillary and wetting phenomena, dynamic surface tension, interfacial flows including Marangoni effects, and the mechanics of encapsulating films. We also use elastic energy stored in confined liquid crystals to direct particles to assemble. Current work includes peptide surfactants for the separation of rare earth elements. Learn more on our <a href="research.html">Research</a> page.</p>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Kathleen J. Stebe Group. All rights reserved.</p>
+        <p>University of Pennsylvania | School of Engineering and Applied Science</p>
+    </footer>
+
+    <script>
+        const menuToggle = document.getElementById('menuToggle');
+        const navMenu = document.getElementById('navMenu');
+        
+        menuToggle.addEventListener('click', function() {
+            navMenu.classList.toggle('active');
+        });
+        
+        // Close menu when a link is clicked
+        const navLinks = navMenu.querySelectorAll('a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', function() {
+                navMenu.classList.remove('active');
+            });
+        });
+    </script>
+
+</body>
+</html>

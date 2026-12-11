@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stebe Lab - Media</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1 class="lab-title">Kathleen J. Stebe Group</h1>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+            <nav id="navMenu">                
+                <ul>
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="research.html" class="nav-link">Research</a></li>
+                    <li><a href="people.html" class="nav-link">People</a></li>
+                    <li><a href="publications.html" class="nav-link">Publications</a></li>
+                    <li><a href="media.html" class="nav-link active">Media</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <button class="lightbox-close" onclick="closeLightbox()">×</button>
+            <button class="lightbox-prev" onclick="prevImage()">❮</button>
+            <img class="lightbox-image" id="lightboxImage" src="" alt="Enlarged photo">
+            <button class="lightbox-next" onclick="nextImage()">❯</button>
+            <div class="lightbox-caption" id="lightboxCaption"></div>
+        </div>
+    </div>
+
+    <div class="container">
+        <h1>News and Media</h1>
+
+        <h2>Lab Photos</h2>
+        <div class="gallery" id="gallery">
+            <div class="gallery-item">
+                <img src="images/lab_summer2023.jpg" alt="Stebe group photo, Summer 2023" loading="lazy">
+                <p>Summer 2023</p>
+            </div>
+            <div class="gallery-item">
+                <img src="images/lab_december2022.jpg" alt="Stebe group photo, December 2022" loading="lazy">
+                <p>December 2022</p>
+            </div>
+            <div class="gallery-item">
+                <img src="images/lab_nodate1.jpg" alt="Stebe group photo, Fall 2021" loading="lazy">
+                <p>Fall 2021</p>
+            </div>
+            <div class="gallery-item">
+                <img src="images/lab_nodate2.jpg" alt="Stebe group photo, Fall 2021" loading="lazy">
+                <p>Fall 2021</p>
+            </div>
+            <div class="gallery-item">
+                <img src="images/lab_nodate3.jpg" alt="Stebe group photo, Winter 2021" loading="lazy">
+                <p>Winter 2021</p>
+            </div>
+            <div class="gallery-item">
+                <img src="images/lab_december2018.jpg" alt="Stebe group photo, December 2018" loading="lazy">
+                <p>December 2018</p>
+            </div>
+            <div class="gallery-item">
+                <img src="images/lab_december2016.jpg" alt="Stebe group photo, December 2016" loading="lazy">
+                <p>December 2016</p>
+            </div>
+        </div>
+
+        <h2>Events and Outreach</h2>
+        <div class="research-area">
+            <h3>[News Outlet] - [Date]</h3>
+            <p>"[Article Title]"</p>
+            <p>[Brief description or excerpt from the article about your research]</p>
+            <p><a href="#" target="_blank">Read full article →</a></p>
+        </div>
+
+        <div class="research-area">
+            <h3>[News Outlet] - [Date]</h3>
+            <p>"[Article Title]"</p>
+            <p>[Brief description or excerpt from the article about your research]</p>
+            <p><a href="#" target="_blank">Read full article →</a></p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Kathleen J. Stebe Group. All rights reserved.</p>
+        <p>University of Pennsylvania | School of Engineering and Applied Science</p>
+    </footer>
+
+    <script>
+        // Dynamically build galleryItems from the HTML
+        const galleryItems = [];
+        document.querySelectorAll('.gallery-item').forEach((item, index) => {
+            const img = item.querySelector('img');
+            const caption = item.querySelector('p');
+            galleryItems.push({
+                src: img.src,
+                caption: caption.textContent
+            });
+            item.addEventListener('click', () => openLightbox(index));
+        });
+
+        let currentIndex = 0;
+
+        function openLightbox(index) {
+            currentIndex = index;
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImage = document.getElementById('lightboxImage');
+            const lightboxCaption = document.getElementById('lightboxCaption');
+            
+            lightboxImage.src = galleryItems[currentIndex].src;
+            lightboxCaption.textContent = galleryItems[currentIndex].caption;
+            lightbox.classList.add('active');
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightbox').classList.remove('active');
+        }
+
+        function nextImage() {
+            currentIndex = (currentIndex + 1) % galleryItems.length;
+            const lightboxImage = document.getElementById('lightboxImage');
+            const lightboxCaption = document.getElementById('lightboxCaption');
+            
+            lightboxImage.src = galleryItems[currentIndex].src;
+            lightboxCaption.textContent = galleryItems[currentIndex].caption;
+        }
+
+        function prevImage() {
+            currentIndex = (currentIndex - 1 + galleryItems.length) % galleryItems.length;
+            const lightboxImage = document.getElementById('lightboxImage');
+            const lightboxCaption = document.getElementById('lightboxCaption');
+            
+            lightboxImage.src = galleryItems[currentIndex].src;
+            lightboxCaption.textContent = galleryItems[currentIndex].caption;
+        }
+
+        // Close lightbox when clicking outside the image
+        document.getElementById('lightbox').addEventListener('click', function(e) {
+            if (!e.target.closest('.lightbox-content')) {
+                closeLightbox();
+            }
+        });
+
+        // Keyboard navigation
+        document.addEventListener('keydown', function(e) {
+            if (document.getElementById('lightbox').classList.contains('active')) {
+                if (e.key === 'ArrowRight') nextImage();
+                if (e.key === 'ArrowLeft') prevImage();
+                if (e.key === 'Escape') closeLightbox();
+            }
+        });
+
+        // Menu toggle
+        const menuToggle = document.getElementById('menuToggle');
+        const navMenu = document.getElementById('navMenu');
+        
+        menuToggle.addEventListener('click', function() {
+            navMenu.classList.toggle('active');
+        });
+        
+        const navLinks = navMenu.querySelectorAll('a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', function() {
+                navMenu.classList.remove('active');
+            });
+        });
+    </script>    
+
+</body>
+</html>

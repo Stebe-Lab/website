@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stebe Lab - Contact</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1 class="lab-title">Kathleen J. Stebe Group</h1>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+            <nav id="navMenu">
+                <ul>
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="research.html" class="nav-link">Research</a></li>
+                    <li><a href="people.html" class="nav-link">People</a></li>
+                    <li><a href="publications.html" class="nav-link">Publications</a></li>
+                    <li><a href="media.html" class="nav-link">Media</a></li>
+                    <li><a href="contact.html" class="nav-link active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <h1>Contact Us</h1>
+
+        <p>We welcome inquiries from prospective students, collaborators, and anyone interested in our research.</p>
+
+        <div class="highlight-box" style="margin-top: 2rem;">
+            <h2>Join us!</h2>
+            <p>We are always looking for motivated undergraduate students, graduate students, and postdocs to join our group. <br>If you're interested in our research, please refer to the following links: </p>
+            <p><strong>Undergraduate:</strong> <a href="mailto:kstebe@seas.upenn.edu">kstebe@seas.upenn.edu</a></p>
+            <p><strong>Masters:</strong> <a href="https://cbe.seas.upenn.edu/graduate/masters/admissions/">CBE Master's Admissions</a></p>
+            <p><strong>Ph.D.:</strong> <a href="https://cbe.seas.upenn.edu/graduate/doctoral/admissions/">CBE Ph.D. Admissions</a></p>
+            <p><strong>Postdoc:</strong> <a href="mailto:kstebe@seas.upenn.edu">kstebe@seas.upenn.edu</a></p>
+        </div>
+
+        <div class="contact-info">
+            <h2>Lab Address</h2>
+            <p>Towne Building, Room 364<br>
+            University of Pennsylvania<br>
+            220 S. 33rd St.<br>
+            Philadelphia, PA 19104</p>
+            
+            <h3>Location Map</h3>
+            <div class="map-embed">
+                <iframe src="https://www.google.com/maps/d/u/0/embed?mid=1ZMRXCm1YPQzrOU_yR2QBLqtrsqzgeQ4" title="Map to Towne Building, University of Pennsylvania" loading="lazy"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Kathleen J. Stebe Group. All rights reserved.</p>
+        <p>University of Pennsylvania | School of Engineering and Applied Science</p>
+    </footer>
+
+    <script>
+        const menuToggle = document.getElementById('menuToggle');
+        const navMenu = document.getElementById('navMenu');
+
+        menuToggle.addEventListener('click', function() {
+            navMenu.classList.toggle('active');
+        });
+
+        // Close menu when a link is clicked
+        navMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', function() {
+                navMenu.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>

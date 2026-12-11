@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stebe Lab - Research</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1 class="lab-title">Kathleen J. Stebe Group</h1>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+            <nav id="navMenu">                
+                <ul>
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="research.html" class="nav-link active">Research</a></li>
+                    <li><a href="people.html" class="nav-link">People</a></li>
+                    <li><a href="publications.html" class="nav-link">Publications</a></li>
+                    <li><a href="media.html" class="nav-link">Media</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <h1>Research</h1>
+        
+        <p>Our research focuses on the understanding of directed assembly in soft matter systems and complex fluid interfaces, often in far from equilibrium settings. We develop fundamental arguments to design novel strategies in material and process design to address societal needs. </p>
+
+        <div class="research-area">
+            <h2>Peptide Surfactants for Rare Earth Element Separations</h2>
+            <p>Rare earth elements (REEs) are essential for many modern technologies. However, REEs are traditionally separated through liquid-liquid extraction, using unsustainable organic solvents and extractants that are harmful to humans and the environment. We are focused on designing novel "green" peptide surfactants (PEPS) that selectively bind to REEs. The interfacial activity of the PEPS-REE complexes supports their separation from aqueous feedstocks through environmentally friendly processes, such as froth flotation.</p>
+            <h3>Key Publications:</h3>
+            <ul>
+                <li><p>Luis E. Ortuno Macias, Felipe Jiménez-Ángeles, Jason G. Marmorstein, Yiming Wang, Stephen A. Crane, Surabh KT, Pan Sun, Bikash Sapkota, Eshe Hummingbird, Woojin Jung, Baofu Qiao, Daeyeon Lee, Ivan J Dmochowski, Robert J. Messinger, Mark L. Schlossman, Cesar De La Fuente-Nunez, Ravi Radhakrishnan, E. James Petersson, Monica Olvera de la Cruz, Wei Bu, Mrinal Bera, Binhua Lin, Raymond S. Tu, Kathleen J. Stebe, and Charles Maldarelli. "Lanthanide binding peptide surfactants at air–aqueous interfaces for interfacial separation of rare earth elements." <i>PNAS</i> (2024), 121, 52, e2411763121.</p></li>
+                <li><p>Stephen A. Crane, Felipe Jiménez-Ángeles, Yiming Wang, Luis E. Ortuno Macias, Jason G. Marmorstein, Jiayi Deng, Mehdi Molaei, E. James Petersson, Ravi Radhakrishnan, Cesar de la Fuente-Nunez, Monica Olvera de la Cruz, Raymond S. Tu, Charles Maldarelli, Ivan J. Dmochowski, and Kathleen J. Stebe. "Interfacial rheology of lanthanide binding peptide surfactants at the air–water interface." <i>Soft Matter</i> (2024), 20, 46, 9161.</p></li>
+            </ul>
+        </div>
+
+        <div class="research-area">
+            <h2>Nematic Liquid Crystals Defects</h2>
+            <p>Description of your second research area. Explain the significance of this work and how it connects to broader scientific questions.</p>
+            <h3>Key Publications:</h3>
+            <ul>
+                <li>Author names (Year). "Paper title." Journal Name, Volume(Issue), pages.</li>
+                <li>Author names (Year). "Paper title." Journal Name, Volume(Issue), pages.</li>
+            </ul>
+        </div>
+
+        <div class="research-area">
+            <h2>Functional Complex Fluids</h2>
+            <p>.</p>
+            <h3>Key Publications:</h3>
+            <ul>
+                <li>Author names (Year). "Paper title." Journal Name, Volume(Issue), pages.</li>
+                <li>Author names (Year). "Paper title." Journal Name, Volume(Issue), pages.</li>
+            </ul>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Kathleen J. Stebe Group. All rights reserved.</p>
+        <p>University of Pennsylvania | School of Engineering and Applied Science</p>
+    </footer>
+
+    <script>
+        const menuToggle = document.getElementById('menuToggle');
+        const navMenu = document.getElementById('navMenu');
+        
+        menuToggle.addEventListener('click', function() {
+            navMenu.classList.toggle('active');
+        });
+        
+        // Close menu when a link is clicked
+        const navLinks = navMenu.querySelectorAll('a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', function() {
+                navMenu.classList.remove('active');
+            });
+        });
+    </script>
+
+</body>
+</html>
