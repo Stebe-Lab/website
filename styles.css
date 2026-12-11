@@ -621,8 +621,10 @@ button {
 .news-arrow:disabled { opacity: 0.35; cursor: default; }
 .news-arrow:focus-visible, .news-track:focus-visible { outline: 3px solid rgba(153, 0, 0, 0.4); outline-offset: 2px; }
 
-.news-track { padding-bottom: 0.5rem; }
-.news-page[hidden] { display: none; }
+/* All pages share one grid cell, so the box is always as tall as the tallest page */
+.news-track { display: grid; padding-bottom: 0.5rem; }
+.news-track > .news-page { grid-area: 1 / 1; }
+.news-page[hidden] { display: grid; visibility: hidden; }
 .news-pager {
     display: flex;
     flex-wrap: wrap;
