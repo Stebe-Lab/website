@@ -21,6 +21,7 @@
                     <li><a href="research.html" class="nav-link">Research</a></li>
                     <li><a href="people.html" class="nav-link">People</a></li>
                     <li><a href="publications.html" class="nav-link">Publications</a></li>
+                    <li><a href="news.html" class="nav-link">News</a></li>
                     <li><a href="media.html" class="nav-link">Media</a></li>
                     <li><a href="contact.html" class="nav-link">Contact</a></li>
                 </ul>
@@ -53,38 +54,8 @@
 
         <div class="section">
             <h2>Latest News</h2>
-            <div class="news-grid">
-                <div class="news-card">
-                    <span class="news-date">2026</span>
-                    <h3>Topological flagellum in <i>PNAS</i></h3>
-                    <p>Qi Xing (Jacky) Zhang, Claire Doré, Mojtaba Rajabi and colleagues show that a sweeping twist defect in a nematic liquid crystal acts as a topological flagellum that enhances colloid translation. <a href="https://doi.org/10.1073/pnas.2618414123" target="_blank">Read the paper</a>.</p>
-                </div>
-                <div class="news-card">
-                    <span class="news-date">2026</span>
-                    <h3>Rare earth separation with silica nanoparticles</h3>
-                    <p>Ivy (Yuxuan) Dai reports pH-tunable, ligand-free selective separation of rare earth elements using silica nanoparticles in <i>ACS Applied Materials &amp; Interfaces</i>. <a href="https://doi.org/10.1021/acsami.5c20869" target="_blank">Read the paper</a>.</p>
-                </div>
-                <div class="news-card">
-                    <span class="news-date">2026</span>
-                    <h3>Drops-on-stilts microrobots</h3>
-                    <p>Oluwafemi Ligan and colleagues introduce magnetically actuated drops-on-stilts microrobots that transport and deliver hydrophobic cargo, in <i>Advanced Materials Interfaces</i>. <a href="https://doi.org/10.1002/admi.70508" target="_blank">Read the paper</a>.</p>
-                </div>
-                <div class="news-card">
-                    <span class="news-date">2025</span>
-                    <h3>New publications</h3>
-                    <p>Recent work includes 3D printing of bicontinuous nanoparticle-stabilized emulsion gels in <i>Small</i>, and lanthanide-binding tag peptides for rare earth element separation in <i>ACS Nano</i>. <a href="publications.html">See all publications</a>.</p>
-                </div>
-                <div class="news-card">
-                    <span class="news-date">2025</span>
-                    <h3>Welcome, new members</h3>
-                    <p>Dr. Hashir Gauri joined as a postdoctoral researcher in July 2025, and Ting Yu (Irene) Chen joined as a Ph.D. student in Fall 2025. <a href="people.html">Meet the group</a>.</p>
-                </div>
-                <div class="news-card">
-                    <span class="news-date">2021</span>
-                    <h3>National Academy of Engineering</h3>
-                    <p>Professor Stebe was elected to the NAE for contributions to understanding of nonequilibrium processes at soft matter interfaces and their impact on new technologies.</p>
-                </div>
-            </div>
+            <div class="news-grid" id="latestNews"></div>
+            <p class="see-all"><a href="news.html">See all news &rarr;</a></p>
         </div>
 
         <div class="section split">
@@ -110,6 +81,7 @@
                     <li><a href="research.html">Research</a></li>
                     <li><a href="people.html">People</a></li>
                     <li><a href="publications.html">Publications</a></li>
+                    <li><a href="news.html">News</a></li>
                     <li><a href="contact.html">Join us</a></li>
                 </ul>
             </div>
@@ -121,7 +93,10 @@
         <p class="copyright">&copy; 2026 Kathleen J. Stebe Group. All rights reserved.</p>
     </footer>
 
+    <script src="news.js"></script>
     <script>
+        renderLatestNews('latestNews', 6);
+
         const menuToggle = document.getElementById('menuToggle');
         const navMenu = document.getElementById('navMenu');
         

@@ -590,3 +590,12 @@ button {
 
 /* Space between PI card and bio */
 .pi-card + .research-area { margin-top: 1.5rem; }
+
+/* News */
+.news-card { display: flex; flex-direction: column; align-items: flex-start; }
+.news-card p + p { margin-top: 0.6rem; }
+.news-link a { font-family: var(--head); font-weight: 600; font-size: 0.9rem; text-decoration: none; }
+.news-link a:hover { text-decoration: underline; }
+.see-all { text-align: right; margin-top: 1rem; }
+.see-all a { font-family: var(--head); font-weight: 600; text-decoration: none; }
+.see-all a:hover { text-decoration: underline; }
