@@ -19,6 +19,8 @@ const NEWS = [
     { year: 2026, date: "May 2, 2026", title: "Oluwafemi's paper published in <i>Advanced Materials Interfaces</i>.",
       text: "&ldquo;Magnetically actuated drops-on-stilts microrobots for transport and delivery of hydrophobic cargo&rdquo;",
       link: "https://doi.org/10.1002/admi.70508" },
+    { year: 2026, date: "May 2026", title: "Dr. Elham Rahimi joins the team as a postdoc. Welcome!",
+      text: "Elham will work on selective recovery of rare earth elements using chelating surfactants and foam fractionation." },
     { year: 2026, date: "February 12, 2026", title: "Ivy's paper published in <i>ACS Applied Materials &amp; Interfaces</i>.",
       text: "&ldquo;pH-tunable, ligand-free selective separation of rare earth elements using silica nanoparticles&rdquo;",
       link: "https://doi.org/10.1021/acsami.5c20869" },
