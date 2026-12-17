@@ -29,7 +29,7 @@ const ALBUMS = [
       photos: ["images/events/2025-oluwafemi-defense/1.jpg"] },
     { id: "2025-ivy-defense", title: "Ivy's thesis defense", date: "August 29, 2025",
       photos: ["images/events/2025-ivy-defense/1.jpg"] },
-    { id: "2025-graduation", title: "Graduation Ceremony", date: "2025",
+    { id: "2025-graduation", title: "Graduation Ceremony", date: "May 2025",
       photos: ["images/events/2025-graduation/1.jpg"] },
     { id: "2024-summer-party", title: "Summer Group Party", date: "July 2024",
       photos: ["images/events/2024-summer-party/1.jpg"] },
