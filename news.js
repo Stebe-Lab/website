@@ -6,6 +6,7 @@
  *   title: one short sentence, e.g. "Hashir joins the team"
  *   text:  one short line under the headline, e.g. the paper title or "Welcome Hashir as a new postdoc!" (optional)
  *   link:  a URL, e.g. to the paper (optional)
+ *   album: the id of a photo album in media.js, e.g. "2026-zhijian-defense" (optional; adds a "See the photos" link)
  * The home page shows every item in a sideways scroller, newest first.
  */
 const NEWS = [
@@ -13,9 +14,9 @@ const NEWS = [
       text: "&ldquo;A sweeping twist defect as a topological flagellum that enhances colloid translation&rdquo;",
       link: "https://doi.org/10.1073/pnas.2618414123" },
     { year: 2026, date: "September 22, 2026", title: "Zhijian successfully defends thesis",
-      text: "Congratulations, Dr. Zhou!" },
+      text: "Congratulations, Dr. Zhou!", album: "2026-zhijian-defense" },
     { year: 2026, date: "September 15, 2026", title: "Stephen successfully defends thesis",
-      text: "Congratulations, Dr. Crane!" },
+      text: "Congratulations, Dr. Crane!", album: "2026-stephen-defense" },
     { year: 2026, date: "May 2, 2026", title: "Oluwafemi's paper published in <i>Advanced Materials Interfaces</i>",
       text: "&ldquo;Magnetically actuated drops-on-stilts microrobots for transport and delivery of hydrophobic cargo&rdquo;",
       link: "https://doi.org/10.1002/admi.70508" },
@@ -25,7 +26,7 @@ const NEWS = [
       text: "&ldquo;pH-tunable, ligand-free selective separation of rare earth elements using silica nanoparticles&rdquo;",
       link: "https://doi.org/10.1021/acsami.5c20869" },
     { year: 2025, date: "November 24, 2025", title: "Jacky successfully defends thesis",
-      text: "Congratulations, Dr. Zhang!" },
+      text: "Congratulations, Dr. Zhang!", album: "2025-jacky-defense" },
     { year: 2025, date: "November 3, 2025", title: "Phil's paper published in <i>Small</i>",
       text: "&ldquo;3D printing of bicontinuous nanoparticle-stabilized emulsion gels via co-solvent removal&rdquo;",
       link: "https://doi.org/10.1002/smll.202504718" },
@@ -33,11 +34,11 @@ const NEWS = [
       text: "&ldquo;Supramolecular assembly of lanthanide-binding tag peptides for aqueous separation of rare earth elements&rdquo;",
       link: "https://doi.org/10.1021/acsnano.5c05056" },
     { year: 2025, date: "September 23, 2025", title: "Oluwafemi successfully defends thesis",
-      text: "Congratulations, Dr. Ligan!" },
+      text: "Congratulations, Dr. Ligan!", album: "2025-oluwafemi-defense" },
     { year: 2025, date: "Fall 2025", title: "Irene joins the team",
       text: "Welcome Irene as a new Ph.D. student!" },
     { year: 2025, date: "August 29, 2025", title: "Ivy successfully defends thesis",
-      text: "Congratulations, Dr. Dai!" },
+      text: "Congratulations, Dr. Dai!", album: "2025-ivy-defense" },
     { year: 2025, date: "July 2025", title: "Hashir joins the team",
       text: "Welcome Hashir as a new postdoc!" },
     { year: 2025, date: "June 25, 2025", title: "Jed-Joan successfully defends thesis",
@@ -62,7 +63,7 @@ const NEWS = [
     { year: 2023, date: "Fall 2023", title: "Gabriela joins the team",
       text: "Welcome Gabriela as a new Ph.D. student!" },
     { year: 2023, date: "July 14, 2023", title: "Arthur successfully defends thesis",
-      text: "Congratulations, Dr. Wang!" },
+      text: "Congratulations, Dr. Wang!", album: "2023-arthur-defense" },
     { year: 2023, date: "June 2023", title: "Woojin joins the team",
       text: "Welcome Woojin as a new postdoc!" },
     { year: 2023, date: "February 7, 2023", title: "Tiancheng's paper published in <i>Materials Horizons</i>",
@@ -100,6 +101,7 @@ function newsCard(n) {
         (n.text ? '<p>' + n.text + '</p>' : '') +
         (n.link ? '<p class="news-link"><a href="' + n.link + '" target="_blank">' +
             (n.title.includes('paper') ? 'Read the paper' : 'Read more') + ' &rarr;</a></p>' : '') +
+        (n.album ? '<p class="news-link"><a href="media.html#' + n.album + '">See the photos &rarr;</a></p>' : '') +
         '</div>';
 }
 

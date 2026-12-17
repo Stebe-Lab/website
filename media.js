@@ -7,35 +7,36 @@
  *   3. Add an entry at the top of the list below
  *
  * Each entry has:
+ *   id:     the album's folder name, e.g. "2027-lab-retreat" (lets news items link straight to it)
  *   title:  the event, e.g. "Lab retreat"
  *   date:   shown on the card, e.g. "June 2027" (optional)
  *   photos: the photo files, in the order they should be shown; the first one is the cover
  *   captions: one line per photo, in the same order (optional)
  */
 const ALBUMS = [
-    { title: "Zhijian's thesis defense", date: "September 22, 2026",
+    { id: "2026-zhijian-defense", title: "Zhijian's thesis defense", date: "September 22, 2026",
       photos: ["images/events/2026-zhijian-defense/1.jpg"] },
-    { title: "Stephen's thesis defense", date: "September 15, 2026",
+    { id: "2026-stephen-defense", title: "Stephen's thesis defense", date: "September 15, 2026",
       photos: ["images/events/2026-stephen-defense/1.jpg"] },
-    { title: "ACS Colloids", date: "June 2026",
+    { id: "2026-acs", title: "ACS Colloids", date: "June 2026",
       photos: ["images/events/2026-acs/1.jpg"] },
-    { title: "Graduation Ceremony", date: "May 2026",
+    { id: "2026-graduation", title: "Graduation Ceremony", date: "May 2026",
       photos: ["images/events/2026-graduation/1.jpg",
                "images/events/2026-graduation/2.jpg",
                "images/events/2026-graduation/3.jpg"] },
-    { title: "Jacky's thesis defense", date: "November 24, 2025",
+    { id: "2025-jacky-defense", title: "Jacky's thesis defense", date: "November 24, 2025",
       photos: ["images/events/2025-jacky-defense/1.jpg"] },
-    { title: "Oluwafemi's thesis defense", date: "September 23, 2025",
+    { id: "2025-oluwafemi-defense", title: "Oluwafemi's thesis defense", date: "September 23, 2025",
       photos: ["images/events/2025-oluwafemi-defense/1.jpg"] },
-    { title: "Ivy's thesis defense", date: "August 29, 2025",
+    { id: "2025-ivy-defense", title: "Ivy's thesis defense", date: "August 29, 2025",
       photos: ["images/events/2025-ivy-defense/1.jpg"] },
-    { title: "Summer Group Party", date: "July 2024",
+    { id: "2024-summer-party", title: "Summer Group Party", date: "July 2024",
       photos: ["images/events/2024-summer-party/1.jpg"] },
-    { title: "Winter Group Party", date: "December 2023",
+    { id: "2023-winter-party", title: "Winter Group Party", date: "December 2023",
       photos: ["images/events/2023-winter-party/1.jpg"] },
-    { title: "AIChE Annual Meeting", date: "November 2023",
+    { id: "2023-aiche", title: "AIChE Annual Meeting", date: "November 2023",
       photos: ["images/events/2023-aiche/1.jpg"] },
-    { title: "Arthur's thesis defense", date: "July 14, 2023",
+    { id: "2023-arthur-defense", title: "Arthur's thesis defense", date: "July 14, 2023",
       photos: ["images/events/2023-arthur-defense/1.jpg"] },
     { title: "Summer Group Party", date: "Summer 2023",
       photos: ["images/lab_summer2023.jpg"] },
@@ -58,7 +59,7 @@ function renderAlbums(id) {
     el.innerHTML = ALBUMS.map((a, i) => {
         const n = a.photos.length;
         const label = a.title + (a.date ? ', ' + a.date : '');
-        return '<button type="button" class="album-card" data-album="' + i + '" aria-label="Open photos: ' + label + '">' +
+        return '<button type="button" class="album-card" data-album="' + i + '"' + (a.id ? ' id="' + a.id + '"' : '') + ' aria-label="Open photos: ' + label + '">' +
             '<span class="album-cover"><img src="' + a.photos[0] + '" alt="" loading="lazy">' +
             (n > 1 ? '<span class="album-count">' + n + ' photos</span>' : '') + '</span>' +
             '<span class="album-body">' +
@@ -110,6 +111,18 @@ function setupAlbumViewer(gridId) {
         const card = e.target.closest('.album-card');
         if (card) open(+card.dataset.album, card);
     });
+    // A link like media.html#2026-zhijian-defense opens that album straight away
+    function openFromLink() {
+        const id = decodeURIComponent(location.hash.slice(1));
+        const i = ALBUMS.findIndex(a => a.id === id);
+        if (i < 0) return;
+        const card = document.getElementById(id);
+        card.scrollIntoView({ block: 'center' });
+        open(i, card);
+    }
+    window.addEventListener('hashchange', openFromLink);
+    openFromLink();
+
     prev.addEventListener('click', () => show(index - 1));
     next.addEventListener('click', () => show(index + 1));
     close.addEventListener('click', shut);
